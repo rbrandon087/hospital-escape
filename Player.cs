@@ -9,6 +9,7 @@ using System;
 // "partial" = Godot adds some hidden code to this class. Nothing for me to do.
 public partial class Player : CharacterBody2D
 {
+    const float Speed = 200f; // How fast the player will move (pixels/sec)
     // _PhysicsProcess runs about 60 times a second, so movement goes here.
     // public   = Godot is allowed to call it
     // override = replace CharacterBody2D's empty version with mine
@@ -18,6 +19,10 @@ public partial class Player : CharacterBody2D
     //            Used so speed is the same on fast and slow computers.
     public override void _PhysicsProcess(double delta)
     {
-        // movement code goes here (next step!)
+        // movement code goes here
+        Vector2 direction = Input.GetVector("ui_left", "ui_right", "ui_up", "ui_down");
+        // direction is a Vector2 that points in the direction we want to move.
+        Velocity = direction * Speed; // Velocity is a built-in variable that CharacterBody2D uses to move and collide.
+        MoveAndSlide(); // Move the player in the direction of Velocity while sliding along walls.
     }
 }
