@@ -1,0 +1,23 @@
+// Bring in Godot's tools (nodes, input, Vector2, etc.)
+using Godot;
+// Bring in general C# tools
+using System;
+
+// Player is my blueprint for the player.
+// ": CharacterBody2D" = Player IS A CharacterBody2D,
+// so it already knows how to move and collide (inheritance).
+// "partial" = Godot adds some hidden code to this class. Nothing for me to do.
+public partial class Player : CharacterBody2D
+{
+    // _PhysicsProcess runs about 60 times a second, so movement goes here.
+    // public   = Godot is allowed to call it
+    // override = replace CharacterBody2D's empty version with mine
+    // void     = it doesn't give anything back, it just does stuff
+    // delta    = seconds since the last frame (about 0.016).
+    //            "double" = a number with decimals.
+    //            Used so speed is the same on fast and slow computers.
+    public override void _PhysicsProcess(double delta)
+    {
+        // movement code goes here (next step!)
+    }
+}
