@@ -2,7 +2,23 @@
 
 [ext_resource type="PackedScene" uid="uid://hi6dfwk775lb" path="res://player.tscn" id="1_ig7tw"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig7tw"]
+size = Vector2(32, 200)
+
 [node name="Main" type="Node2D" unique_id=1724638199]
 
 [node name="Player" parent="." unique_id=1339605337 instance=ExtResource("1_ig7tw")]
 position = Vector2(545, 314)
+
+[node name="Wall" type="StaticBody2D" parent="." unique_id=463394234]
+position = Vector2(625, 314)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall" unique_id=676608257]
+shape = SubResource("RectangleShape2D_ig7tw")
+
+[node name="ColorRect" type="ColorRect" parent="Wall" unique_id=1551103040]
+offset_left = -16.0
+offset_top = -100.0
+offset_right = 16.0
+offset_bottom = 100.0
+color = Color(1, 0.051830173, 0.010785103, 1)
