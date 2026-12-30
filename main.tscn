@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://d34mi5bdvmso"]
 
 [ext_resource type="PackedScene" uid="uid://km1uejck1v3r" path="res://wall.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dlksr857d0uj1" path="res://keycard.tscn" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://hi6dfwk775lb" path="res://player.tscn" id="1_ig7tw"]
 
 [node name="Main" type="Node2D" unique_id=1724638199]
+
+[node name="Keycard" parent="." unique_id=776189236 instance=ExtResource("1_h2yge")]
+position = Vector2(440, 220)
 
 [node name="Wall4" parent="." unique_id=1205354495 instance=ExtResource("1_0xm2m")]
 position = Vector2(506, 403)

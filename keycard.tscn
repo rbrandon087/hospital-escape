@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dlksr857d0uj1"]
+
+[ext_resource type="Script" uid="uid://b3gin54uv6vnr" path="res://Keycard.cs" id="1_mrm1b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jobxc"]
+size = Vector2(32, 32)
+
+[node name="Keycard" type="Area2D" unique_id=776189236]
+script = ExtResource("1_mrm1b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=815052713]
+shape = SubResource("RectangleShape2D_jobxc")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=857101872]
+offset_left = -6.0
+offset_top = -4.0
+offset_right = 6.0
+offset_bottom = 4.0
+color = Color(1, 0.057427466, 0.9368576, 1)
