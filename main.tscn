@@ -1,24 +1,23 @@
 [gd_scene format=3 uid="uid://d34mi5bdvmso"]
 
+[ext_resource type="PackedScene" uid="uid://km1uejck1v3r" path="res://wall.tscn" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://hi6dfwk775lb" path="res://player.tscn" id="1_ig7tw"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig7tw"]
-size = Vector2(32, 200)
-
 [node name="Main" type="Node2D" unique_id=1724638199]
+
+[node name="Wall4" parent="." unique_id=1205354495 instance=ExtResource("1_0xm2m")]
+position = Vector2(506, 403)
+rotation = 1.5707964
+
+[node name="Wall3" parent="." unique_id=1559191036 instance=ExtResource("1_0xm2m")]
+position = Vector2(389, 288)
 
 [node name="Player" parent="." unique_id=1339605337 instance=ExtResource("1_ig7tw")]
 position = Vector2(545, 314)
 
-[node name="Wall" type="StaticBody2D" parent="." unique_id=463394234]
-position = Vector2(625, 314)
+[node name="Wall" parent="." unique_id=1699427682 instance=ExtResource("1_0xm2m")]
+position = Vector2(621, 287)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall" unique_id=676608257]
-shape = SubResource("RectangleShape2D_ig7tw")
-
-[node name="ColorRect" type="ColorRect" parent="Wall" unique_id=1551103040]
-offset_left = -16.0
-offset_top = -100.0
-offset_right = 16.0
-offset_bottom = 100.0
-color = Color(1, 0.051830173, 0.010785103, 1)
+[node name="Wall2" parent="." unique_id=1705868131 instance=ExtResource("1_0xm2m")]
+position = Vector2(505, 171)
+rotation = 1.5707964
