@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://hi6dfwk775lb"]
 
+[ext_resource type="Script" uid="uid://ciau41i00rmtq" path="res://Player.cs" id="1_4flbx"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
 
 [node name="Player" type="CharacterBody2D" unique_id=1339605337]
+script = ExtResource("1_4flbx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1738804627]
 shape = SubResource("RectangleShape2D_sh265")
