@@ -25,4 +25,6 @@ public partial class Player : CharacterBody2D
         Velocity = direction * Speed; // Velocity is a built-in variable that CharacterBody2D uses to move and collide.
         MoveAndSlide(); // Move the player in the direction of Velocity while sliding along walls.
     }
+
+    public bool HasKeycard = false; // Track if the player has the keycard. This is public so other scripts can check it.
 }

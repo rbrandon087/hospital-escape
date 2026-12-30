@@ -3,11 +3,17 @@ using System;
 
 public partial class Keycard : Area2D
 {
-    bool playerNearby = false;
+    bool playerNearby = false; // Track if the player is near the keycard
+
+    Player player; // Reference to the player object
 
     private void OnPlayerEntered(Node2D body)
     {
-        playerNearby = true;
+        if (body is Player) // Check if the body that entered is the player
+        {
+            player = body as Player; // Store a reference to the player object
+            playerNearby = true; // Set the flag to true when the player is nearby
+        }
     }
 
     private void OnPlayerExited(Node2D body)
