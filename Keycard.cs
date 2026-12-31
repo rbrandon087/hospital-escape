@@ -32,6 +32,8 @@ public partial class Keycard : Area2D
         if (playerNearby && Input.IsActionJustPressed("Interact"))
         {
             // Handle keycard interaction
+            player.HasKeycard = true; // Set the player's HasKeycard property to true
+            GD.Print("Player picked up the keycard!");
             QueueFree(); // Remove the keycard from the scene
         }
     }
