@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://cq5a1b04rwt5f"]
 
+[ext_resource type="Script" uid="uid://dimqdoiuiaxc3" path="res://Door.cs" id="1_ba8gm"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hun61"]
 size = Vector2(32, 48)
 
@@ -7,6 +9,7 @@ size = Vector2(32, 48)
 size = Vector2(64, 64)
 
 [node name="Door" type="StaticBody2D" unique_id=883602656]
+script = ExtResource("1_ba8gm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1547355472]
 shape = SubResource("RectangleShape2D_hun61")
